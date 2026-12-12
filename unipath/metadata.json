@@ -1,0 +1,6 @@
+{
+  "name": "UniPath",
+  "description": "Your future university, discovered intelligently. Compare degrees, historical merit, scholarships, and verified outcomes across Pakistan and internationally.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
